@@ -8,7 +8,7 @@ Welcome to the AI Security repository.
 
 This repository is dedicated to studying, implementing, and experimenting with security concepts in modern Artificial Intelligence systems. It serves as a collaborative workspace for research, development, and practical implementations related to AI security.
 
-## Topics
+Topics
 
 - AI Security Fundamentals
 - Large Language Model (LLM) Security
@@ -20,17 +20,17 @@ This repository is dedicated to studying, implementing, and experimenting with s
 - AI Defense Mechanisms
 - Secure AI Deployment
 
-## Objectives
+Objectives
 
 - Explore emerging AI security threats.
 - Develop and evaluate defensive techniques.
 - Build practical security tools and demonstrations.
 - Document research findings and experiments.
 
-## Repository Status
+Repository Status
 
 🚧 Under Active Development
 
-## Contributors
+Contributors
 
 This project is maintained collaboratively by the research team.
